@@ -279,7 +279,7 @@ Format of each line: path, SHA-256, role.
   Synthetic 14-line control (written by Claude); not a sample
 
 - `docs/A13_REHEARSAL_AND_PACKAGE_CHECKLIST.md`  
-  sha256 `237b08ec335409739faf6b12ecb56bd428ab1e7a152090f5bcdf0deca44c12b0`  
+  sha256 `c33ab64ac5fb8319991a244bd5137455d0c7ca5ff51b82b3b0035742850e8f34`  
   Assignment 13 rehearsal and package checklist (fill-in timing fields empty until I rehearse)
 
 - `docs/AI_VALIDATION_LEDGER.md`  

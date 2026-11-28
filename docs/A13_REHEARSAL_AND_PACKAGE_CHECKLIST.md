@@ -4,7 +4,9 @@ Nitin Prakash, CISC 699. Written 28 November 2026 (drafted by Claude). Nothing h
 
 ## 1. Presentation time
 
-No presentation time has been set (my answer on 28 November). I will request it from the instructor using the message below, and I use a planning target of 9 minutes, which is not a requirement. The target comes from the speaking script (`docs/SPEAKING_SCRIPT_A12.md`): about 1,150 spoken words, estimated at 8.5 minutes at 135 words a minute. That is an estimate, not a measured time.
+No presentation time has been set (my answer on 28 November). I will request it from the instructor using the message below, and I use a planning target of 9 minutes, which is not a requirement. The target comes from the speaking script (`docs/SPEAKING_SCRIPT_A12.md`): 1,048 spoken words (counted 28 November), which is about 7.8 minutes at an assumed 135 words a minute. That is an estimate, not a measured time.
+
+Computed pacing estimate (not a rehearsal; by word count at an assumed 135 words a minute, so real times will differ): slide 1 26 s, slide 2 34 s, slide 3 58 s, slide 4 45 s, slide 5 37 s, slide 6 47 s, slide 7 60 s, slide 8 53 s, slide 9 40 s, slide 10 36 s, slide 11 30 s; total about 7.8 minutes. The script's own slide targets add up to 9:10, so the script is probably about 1 minute short of its slot. Slides 3 and 7 carry the most words (130 and 134) and are the likely places to run long once I add pauses and gestures. Correction: an earlier draft of this record said 1,150 words; the count is 1,048.
 
 Message to send: “Could you tell me how long the final research presentation is, when it takes place and in what setting (room, screen share or recording)? I have prepared about 9 minutes and can cut to 7 or extend to 12.”
 
