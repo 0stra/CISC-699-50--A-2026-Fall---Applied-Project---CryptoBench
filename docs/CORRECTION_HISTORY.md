@@ -27,3 +27,9 @@ Correction history for the Assignment 10 release candidate, written 5 November 2
 
 - `own_pass_2.md` has no "Help received:" line and its "Consulted" line says "nothing". `own_pass_agreed.md` records that Claude printed the numbered file for me, flagged wrong line numbers in my first draft of pass 2, and showed me disputed lines. I have not edited my pass 2 header. The header and the agreed-list note disagree; the agreed-list note is the accurate one. I will correct the header and record the correction here.
 - The Assignment 11 record tag `a11-draft1` is created by me after the commit named in the cover note.
+
+## 28 November 2026 (Assignment 13)
+
+- README text on independent run and source pass corrected (it said nobody else had run it). Two manifest roles corrected.
+- `docs/K4_RULE_ANALYSIS_2026-11-19.md` pointed to the response log for the variant re-run commands, where they were not; now points to `docs/K4_VARIANTS_RERUN_STEPS.md`.
+- Deck: a style rule made the large numbers on slides 5 and 7 render at body size; fixed in the published deck (version 7). The presented version therefore differs from the 19 November version in appearance only; no text changed.

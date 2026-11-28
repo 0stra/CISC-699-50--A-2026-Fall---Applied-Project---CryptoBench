@@ -115,3 +115,41 @@ Dr. Shaalan's Assignment 11 feedback has five priorities, H1 to H5 below. Each e
 - **H3, independent reproducibility.** A person other than me (Gaurav Sharma) ran the checks A to F with the helper script (Semgrep 1.186.0, Ubuntu container). All results matched the expected values (33 matched, 0 differed). Record: `analysis/raw/semgrep_checks_A_to_F_REVIEWER_2026-11-19.txt`; notes and open points in `docs/INDEPENDENT_REVIEW_RECORD_2026-11-19.md`. Limits: a helper script was used, not the document by hand; the runner name was left as a placeholder; his statements about no AI use and no help are his, relayed to me, and unverified.
 - **H1, inventory.** The same person wrote an independent list of operations (`data/reference_inventory/independent_pass_REVIEWER_2026-11-19.txt`). A draft comparison by operation is in `data/reference_inventory/independent_pass_comparison_2026-11-19.md`: most items agree; the helper’s list has wrapper-level salt and prefix operations that the candidate largely lacks. His line numbers do not match the pinned file. I have not reviewed the comparison. The inventory is still not frozen.
 - **Not yet changed:** the thesis, deck and response note (they still say the independent run and pass are not done). They will be updated after I review the comparison.
+
+## Assignment 13 entries (28 November 2026): Dr. Shaalan's feedback on the Assignment 12 package
+
+Dr. Shaalan praised the package and gave five recommendations for the final thesis. These are feedback, not approval of the thesis or of a defense.
+
+## H6. "Finalize the research scope and contribution" (title, question, abstract, conclusion, deck)
+
+- **Disposition.** Accepted; pending.
+- **Change made.** None yet to the thesis or deck. The suggested title is “CryptoBench: A Feasibility Study of Static Cryptographic Discovery for Post-Quantum Migration Readiness”. I will apply it, with a research question about the reliability of the procedure, the meaning of zero findings and the difficulty of a reference inventory, to the abstract, RQs, methods, discussion, conclusion and deck for Assignment 14.
+- **Location.** Thesis title page, 1.2, abstract, 7; deck slides 1, 4 and 9.
+- **Unresolved.** All edits. The cover slide still says Assignment 12 and 19 November.
+
+## H7. "Strengthen the experimental validation" (K4)
+
+- **Disposition.** Pending; my own action.
+- **Change made.** Steps for my own re-run of the twelve variants are in `docs/K4_VARIANTS_RERUN_STEPS.md` (Claude re-ran them on 28 November and got the recorded outcomes; that is not my check). I answered on 28 November that I have not yet re-run them or read the rule.
+- **Location.** `docs/K4_RULE_ANALYSIS_2026-11-19.md`; claims register.
+- **Unresolved.** My reading of the rule, my terminal output with versions, and the K4 status. K4 stays provisional until then.
+
+## H8. "Finalize the reference inventory"
+
+- **Disposition.** Partly done by me, details not yet recorded; pending.
+- **Change made.** I reported on 28 November that I reviewed the ten items and the comparison. I have not yet supplied what I decided, so no decision is recorded. The candidate is not frozen.
+- **Location.** `data/reference_inventory/`; `docs/INVENTORY_FREEZE_RECORD.md`.
+- **Unresolved.** My item-by-item decisions, whether wrapper-level salt and prefix operations belong, the disagreements with the reviewer, a re-validation against CycloneDX, the final hash and the freeze decision. No recall or precision will be reported before that.
+
+## H9. "Complete personal verification of AI-supported research"
+
+- **Disposition.** Partly done by me, details not yet recorded; pending.
+- **Change made.** I reported on 28 November that I read the key papers. I have not yet said which, so the matrix and the † and ‡ marks are unchanged.
+- **Location.** `docs/VERIFICATION_MATRIX_2026-11-19.md`; reference list.
+- **Unresolved.** Which papers, my notes, the bibliographic checks (including Ami et al.), my review of the AI-made figures, and the updated matrix.
+
+## H10. "Prepare for the presentation and defense"
+
+- **Disposition.** Started in Assignment 13; the rehearsal is pending.
+- **Change made.** Question notes (`docs/QUESTION_NOTES_A13.md`), a rehearsal protocol and fill-in log, and a package audit (`docs/A13_REHEARSAL_AND_PACKAGE_CHECKLIST.md`, `docs/MANIFEST_AUDIT_A13.md`). No timed rehearsal has been done and no presentation time is set; a request to the instructor is drafted.
+- **Unresolved.** The timed runs, the time slot, the live access test, and the recording status.

@@ -51,6 +51,6 @@ Does not support: anything about how often these shapes occur in real code; any 
 ## My checklist (not yet done)
 
 1. Open the rule file (`java/lang/security/audit/crypto/use-of-md5-digest-utils.yaml` in the pinned clone) and read the four lines above myself. Write one sentence per condition in my own words.
-2. Re-run the twelve variants in my Docker container (commands in the response log entry H2) and save the output as `analysis/raw/semgrep_K4_variants_PERSONAL_<date>.txt`.
+2. Re-run the twelve variants in my Docker container (commands: `docs/K4_VARIANTS_RERUN_STEPS.md`, added 28 November because the earlier pointer to the response log was wrong) and save the output as `analysis/raw/semgrep_K4_variants_PERSONAL_<date>.txt`.
 3. Compare each result with `data/test_material/k4_variants/expected_outcomes.tsv`. Any difference is recorded, not fixed quietly.
 4. If steps 1 to 3 agree, change the K4 status in a new register version. If not, change K4's wording.

@@ -83,3 +83,10 @@ I will re-read the rule YAML against lines 15 and 259 (item 2), open the cited p
 
 - **AI step.** Claude filed the helper’s run output and source-pass list unedited, wrote the review record, and drafted a comparison by operation with the candidate inventory.
 - **Student verification.** Not yet done: I have not reviewed the comparison. The helper’s statements about no AI use and no help were relayed to Claude by me and have not been verified by anyone else.
+
+## 9f. Assignment 13 work (28 November 2026)
+
+- **Tool and purpose.** Claude (Sonnet 5.5) audited the manifest, README and links, corrected README and manifest text, fixed a deck style rule, rendered a backup PDF of the deck, and drafted the rehearsal and checklist record, question notes, manifest audit, K4 re-run steps, closeout reflection draft and response log entries H6 to H10.
+- **Affected files.** `README.md`, `docs/RELEASE_MANIFEST.md`, `docs/K4_RULE_ANALYSIS_2026-11-19.md`, `docs/K4_VARIANTS_RERUN_STEPS.md`, `docs/A13_REHEARSAL_AND_PACKAGE_CHECKLIST.md`, `docs/MANIFEST_AUDIT_A13.md`, `docs/QUESTION_NOTES_A13.md`, `docs/CLOSEOUT_REFLECTION_DRAFT.md`, `docs/RESPONSE_LOG.md`.
+- **Verification so far.** Mechanical: manifest hashes, existence of evidence paths, HTTP status of sampled links, the K4 steps run by Claude. Not done by the student: reading of these drafts, any timed rehearsal, the K4 re-run, and the reading notes. The rehearsal fields are empty because no rehearsal has happened.
+- **Student decisions.** The answers given on 28 November (no K4 re-run yet, not rehearsed, key papers read, items and comparison reviewed) are reported by the student and are recorded as such.
