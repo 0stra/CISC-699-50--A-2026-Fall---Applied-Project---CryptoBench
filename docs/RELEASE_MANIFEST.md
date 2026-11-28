@@ -374,6 +374,10 @@ Format of each line: path, SHA-256, role.
   sha256 `d6cef33529fad41948dc761bf6e28f1ba8d1f3b0da2804b009123d75450fec3d`  
   Updated speaking script (28 November; not timed aloud)
 
+- `docs/STUDENT_DECISION_PACK_A13.md`  
+  sha256 `b90ffd1b5e55606e7047e5f19668bc930b3126864ba97b701e436472ca4c0b2d`  
+  Reading and decision pack for me (K4, inventory scope, papers); preparation only, no results
+
 - `docs/SPEAKING_SCRIPT_A12.md`  
   sha256 `3a7392a3ea58aa214d5baa85569de8c462952d48ae2848417bd58216037b6197`  
   Nine-minute speaking script for the deck (written by Claude; not yet rehearsed by me)
