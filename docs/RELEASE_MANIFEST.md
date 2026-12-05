@@ -499,5 +499,5 @@ Format of each line: path, SHA-256, role.
   Comparison of P9 with the expected outcomes (12 of 12 same)
 
 - `journal/2026-12-05.md`  
-  sha256 `34f7cb5a3405a97080a362285fff0e8c451ae4fe2a2c906e127c4e17365a7ef8`  
+  sha256 `6e75fdfbe58f8de14048b7a6a257e2c0e2600965b0a6c4d72e128678d0a83181`  
   Journal entry, 5 December
