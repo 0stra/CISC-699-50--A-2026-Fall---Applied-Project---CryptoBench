@@ -57,3 +57,7 @@ No citation should be treated as validated until I have opened it and confirmed 
 - Figures 1 and 2: script not stored (section 2).
 - K9: Claude's first container run was not saved.
 - The attempts that did not run to a result on 4 November are not reproduced in the P6 and P7 records; they are in git history (`docs/CORRECTION_HISTORY.md`).
+
+## Update, 5 December 2026
+
+Ami et al.: the 2022 paper's DOI is 10.1109/SP46214.2022.00024 (the number 9833582 in the student's list is the IEEE Xplore document number), pages 397 to 414 per the authors' listing with a conflicting 614 to 631 at NSF PAR (unresolved); the 2026 journal paper is ACM TOPS (authors, title and year confirmed; volume, article number and DOI 10.1145/3796221 supplied by the student and not confirmed by Claude). Details: `docs/PAPER_REVIEW_2026-12-05.md`. All sources keep † (not yet read by the student in a form the record can show).

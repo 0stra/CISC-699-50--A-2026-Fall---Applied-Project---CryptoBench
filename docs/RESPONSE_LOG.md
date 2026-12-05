@@ -174,3 +174,10 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Unresolved.** Line 258, the prefix and hand-over questions, my disagreements with Gaurav's list and the freeze decision. Not frozen; no recall or precision.
 
 - **H8 update, later on 5 December.** Line 258 moved to CB-INV-08 (renamed); v2 now 58 lines, hash `21b13144…`. Prefix operations and the hand-over are out of scope. Recorded as a scope difference from Gaurav's list. Freeze: stay provisional. See `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`.
+
+## Update, 5 December 2026 (H9, personal verification of sources)
+
+- **Reported by me.** Titles, authors, years and summaries for nine papers, and the Ami et al. details. I report having read the key papers.
+- **Checked by Claude.** Authors, titles, venues and years of the Ami papers are confirmed. The DOI I supplied for the 2022 paper is wrong (it is the Xplore document number); the correct DOI is 10.1109/SP46214.2022.00024. The 2022 page numbers conflict between sources. The 2026 volume, article number and DOI are mine and not confirmed.
+- **Status.** All † marks stay; the matrix is not changed to verified-by-me. Record: `docs/PAPER_REVIEW_2026-12-05.md`.
+- **Unresolved.** One sentence in my own words for each key paper and a check of the four numbers the thesis uses; the 2022 page range; the 2026 DOI.

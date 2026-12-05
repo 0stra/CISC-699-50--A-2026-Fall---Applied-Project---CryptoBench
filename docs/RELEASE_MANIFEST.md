@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `4d442616f3d757aa7e881b7477a42b8930ba366fc080725a41b43a0bff2940f4`  
+  sha256 `ab5cefb98ffe57184ab229003a6756138dd3a0bd1ab3a780c5c7f556a1ee1d64`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -363,7 +363,7 @@ Format of each line: path, SHA-256, role.
   Response and remaining-work note, text version
 
 - `docs/SOURCE_LEDGER.md`  
-  sha256 `429c9f6a772e9988d45cc5a9462544527ab88cadc12b53e7c37d38139f7381bc`  
+  sha256 `e6359910a9b245e50d03aae1a6201b14ca2a1a7b216c0843476aff9b4d9c4153`  
   Source of every result, figure, label, interpretation and citation, with verification status
 
 - `docs/SPEAKING_OUTLINE_A12.md`  
@@ -521,3 +521,7 @@ Format of each line: path, SHA-256, role.
 - `analysis/raw/cyclonedx_schema_validation_REFERENCE_v2_2026-12-05.txt`  
   sha256 `446c6ed4d3a9275c86742b8553226100c89307fb4cd4173ffe36073596ac6a72`  
   Raw record: CycloneDX 1.6 validation of candidate v2, with negative control (run by Claude)
+
+- `docs/PAPER_REVIEW_2026-12-05.md`  
+  sha256 `db9cbe650b695a3aa23cee1d12925dc75d35ce7b53dabced0c31f3984819a9fe`  
+  Paper details supplied by me, Claude's bibliographic checks (Ami et al. DOI corrected) and reading status
