@@ -153,3 +153,9 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Disposition.** Started in Assignment 13; the rehearsal is pending.
 - **Change made.** Question notes (`docs/QUESTION_NOTES_A13.md`), a rehearsal protocol and fill-in log, and a package audit (`docs/A13_REHEARSAL_AND_PACKAGE_CHECKLIST.md`, `docs/MANIFEST_AUDIT_A13.md`). No timed rehearsal has been done and no presentation time is set; a request to the instructor is drafted.
 - **Unresolved.** The timed runs, the time slot, the live access test, and the recording status.
+
+## Update, 5 December 2026 (H7, K4 re-run)
+
+- **Done by me.** I re-ran the twelve variants and printed the rule. 12 of 12 outcomes equal the expected ones. An earlier attempt the same day recorded nothing, because Semgrep was not installed on my Mac; it is not counted.
+- **Evidence.** `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt` and `_compare.txt`. The raw file is transcribed from pasted terminal text; the original is on my computer.
+- **Unresolved.** My own sentence on what the rule requires; the third K4 conclusion (inventory not frozen).

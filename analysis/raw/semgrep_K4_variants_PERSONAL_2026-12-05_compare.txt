@@ -1,0 +1,16 @@
+Comparison of the student's own re-run (P9, 5 December 2026) with the expected outcomes written before the first run (commit 45f6180). Made by Claude from the transcribed record.
+
+V00_chained_baseline.java: expected match; observed 1 finding(s); same
+V01_variable_form.java: expected no match; observed 0 finding(s); same
+V02_unprefixed_call.java: expected no match; observed 0 finding(s); same
+V03_fully_qualified_receiver.java: expected no match (uncertain); observed 0 finding(s); same
+V04_sha512_chained.java: expected no match; observed 0 finding(s); same
+V05_chained_digest_no_args.java: expected match; observed 1 finding(s); same
+V06_chained_update_not_digest.java: expected no match; observed 0 finding(s); same
+V07_chained_across_lines.java: expected match; observed 1 finding(s); same
+V08_parenthesised_call.java: expected match (uncertain); observed 1 finding(s); same
+V09_md5_static_helper.java: expected no match; observed 0 finding(s); same
+V10_md5Hex_helper.java: expected no match; observed 0 finding(s); same
+V11_chained_result_assigned.java: expected match; observed 1 finding(s); same
+
+12 of 12 same. Notes: V03 and V08 were marked as predicted with uncertainty (*) in the first run; both outcomes agree with it. Reproduced on a second machine (a Mac running Docker), by a different person than the first run (R4, Claude, same Semgrep version 1.186.0).

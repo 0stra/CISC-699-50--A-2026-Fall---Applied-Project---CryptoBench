@@ -1,0 +1,35 @@
+Student's own re-run of the twelve K4 variants (P9), 5 December 2026, about 15:43 America/New_York.
+Run by Nitin Prakash on his MacBook Pro, in Docker, image semgrep/semgrep:1.186.0 (digest sha256:6e1b04340e60e910fbb4ddbf3c857ab0918f064417ad5ac530014ccb3cf8c8f1), rule mounted from the clone at semgrep-rules commit 17e31e11ebac99fb7dfe1cd288f7a32151b6f3f9, variant files from repo commit 9db38e7.
+Transcribed by Claude from the terminal text the student pasted into the chat. The original tee file (~/K4_variants_PERSONAL_raw.txt) is on his computer and is not in this repository; the pasted text is the record here. An earlier attempt the same day produced no Semgrep output because Semgrep was not installed (pip install failed on the system Python 3.8); that attempt is not a result and is not recorded as one.
+
+1.186.0
+a0614baf029418dd
+== V00_chained_baseline.java
+            6| return DigestUtils.getMd5Digest().digest(data); // TARGET
+Ran 1 rule on 1 file: 1 finding.
+== V01_variable_form.java
+Ran 1 rule on 1 file: 0 findings.
+== V02_unprefixed_call.java
+Ran 1 rule on 1 file: 0 findings.
+== V03_fully_qualified_receiver.java
+Ran 1 rule on 1 file: 0 findings.
+== V04_sha512_chained.java
+Ran 1 rule on 1 file: 0 findings.
+== V05_chained_digest_no_args.java
+            6| return DigestUtils.getMd5Digest().digest(); // TARGET
+Ran 1 rule on 1 file: 1 finding.
+== V06_chained_update_not_digest.java
+Ran 1 rule on 1 file: 0 findings.
+== V07_chained_across_lines.java
+            7| .getMd5Digest()
+Ran 1 rule on 1 file: 1 finding.
+== V08_parenthesised_call.java
+            6| return (DigestUtils.getMd5Digest()).digest(data); // TARGET
+Ran 1 rule on 1 file: 1 finding.
+== V09_md5_static_helper.java
+Ran 1 rule on 1 file: 0 findings.
+== V10_md5Hex_helper.java
+Ran 1 rule on 1 file: 0 findings.
+== V11_chained_result_assigned.java
+            6| byte[] h = DigestUtils.getMd5Digest().digest(data); // TARGET
+Ran 1 rule on 1 file: 1 finding.

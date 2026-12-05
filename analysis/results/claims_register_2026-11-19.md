@@ -174,3 +174,9 @@ Md5Crypt.java: apache/commons-codec commit f13dd50f566c318283c4138820b15d75c26a0
 ## Update, 19 November 2026 evening (no claim wording changed)
 
 A person other than me (Gaurav Sharma) ran checks A to F with the helper script on Semgrep 1.186.0 in an Ubuntu container; all 33 comparisons matched (`analysis/raw/semgrep_checks_A_to_F_REVIEWER_2026-11-19.txt`). This adds a second person to the reproduction of K1 and K3 to K9, with these limits: a wrapper script was used; his statements about no AI use and no help are relayed and unverified; the run was time-stamped before the end of his source pass. Limit L4 (no independent run) is narrowed accordingly. His independent source-pass list does not change K4's third conclusion: the inventory is still not frozen. Details: `docs/INDEPENDENT_REVIEW_RECORD_2026-11-19.md`.
+
+## Update, 5 December 2026: K4 re-run by the student (P9)
+
+I re-ran the twelve K4 variants myself on 5 December 2026 (Docker image semgrep/semgrep:1.186.0 on my MacBook, pinned rule at semgrep-rules `17e31e11`, rule hash starting `a0614baf029418dd`). All twelve outcomes equal the expectation written before the first run (12 of 12): V00, V05, V07, V08 and V11 give one finding; the other seven give none. Records: `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt` (transcribed from my pasted terminal text; the original tee file is on my computer) and `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05_compare.txt`. I also printed the rule file with line numbers (lines 29 to 38 as in `docs/K4_RULE_ANALYSIS_2026-11-19.md`).
+
+K4 status after this update: conclusions 1 and 2 are reproduced by me and stay "supported, with limits" (synthetic files, one rule). Not yet done: my one-sentence explanation of the rule in my own words. Conclusion 3 (an unreported inventory item) is still not established because the inventory is not frozen. No claim wording changed.

@@ -91,7 +91,7 @@ Format of each line: path, SHA-256, role.
   Claims register v3: statuses added, L2 corrected
 
 - `analysis/results/claims_register_2026-11-19.md`  
-  sha256 `e0a44f48edc364dfdb21be4502e7d6adea4a8e2be8cbd2abccd74ef63e0659ca`  
+  sha256 `513c8c46d988aae51ceccd7d79b0d13ec86fe70e3d534ae5165d81bd86a5d0a5`  
   Claims register version 4 (K4 and K9 revised; K4 still provisional)
 
 - `analysis/results/figure_10_k4_variants_2026-11-19.png`  
@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `a66592e9957efa970703b4c849b59c37e92e533693560972281651f136d15202`  
+  sha256 `45e5eec9e9b032017b5ca6ad2af276340b7dae0833cab84454ceb6f9aa033d83`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -489,3 +489,15 @@ Format of each line: path, SHA-256, role.
 - `submission/A12/CryptoBench_12_Response_and_Remaining_Work_Note.pdf`  
   sha256 `e2932789f53de00e1ccbb4bbf07e339c852c6d17a3b124550d14cc230dd566d6`  
   Assignment 12 submission copy (thesis or note); not part of the record at the cited commit
+
+- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt`  
+  sha256 `e97241ce7e3a2a67dbe15eb680cbc36d1fae00ef3727bf373f3ef02170253f0d`  
+  Raw record P9: my own re-run of the twelve K4 variants (Docker, Semgrep 1.186.0), transcribed from pasted output
+
+- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05_compare.txt`  
+  sha256 `31a04f2bb9d1d9dd2de2e79136d407f2c3cd4eb9d6ae02018a66b2c8036c52d9`  
+  Comparison of P9 with the expected outcomes (12 of 12 same)
+
+- `journal/2026-12-05.md`  
+  sha256 `34f7cb5a3405a97080a362285fff0e8c451ae4fe2a2c906e127c4e17365a7ef8`  
+  Journal entry, 5 December
