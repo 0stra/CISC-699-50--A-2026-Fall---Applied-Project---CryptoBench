@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `ad2400988394e515445c638ee6fdfd8feb313495cb6dae2044bdb0f615d59b06`  
+  sha256 `3a1957738fc6b9ac12856e5ba2b5029479cdff2f09000888d60812ef778f240a`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -527,5 +527,5 @@ Format of each line: path, SHA-256, role.
   Paper details supplied by me, Claude's bibliographic checks (Ami et al. DOI corrected) and reading status
 
 - `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`  
-  sha256 `0c820c5b7eff1d1f19e69b2cf3278474ba26984e34ae4ce4e145e31beb55ded1`  
-  Delivery and offline fallback test record: machine and software reported, steps not yet reported, live link not tested
+  sha256 `e59551904bdabb5aaedc69eeb2861092e9af3317537d47bc4d470652c6122c5e`  
+  Delivery and offline fallback test record: steps 1 to 3 reported working, 4 to 6 not done, live link not tested

@@ -187,3 +187,5 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Reported by me.** The machine (MacBook Pro 2019, macOS 15.7.9) and that PowerPoint was used. The live deck link was not tested.
 - **Not reported.** A result for each of the six offline-test steps. They are not marked as passed.
 - **Unresolved.** The six step results; the live link; re-export of the backup deck PDF from the final deck. Record: `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`.
+
+- **H10 update, 16:35 on 5 December.** Steps 1 to 3 of the offline test reported as working (deck PDF, PowerPoint Present mode, thesis PDF, Wi-Fi off). Steps 4 to 6 (evidence link offline and online, repository copy) not done. The test must be repeated on the final files.
