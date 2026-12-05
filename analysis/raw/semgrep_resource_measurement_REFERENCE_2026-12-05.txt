@@ -1,0 +1,40 @@
+Resource measurement of the Semgrep arm on Md5Crypt.java, run by Claude (AI assistant) in its cloud container on 5 December 2026 (REFERENCE run, not the student's).
+Purpose: the final thesis asks for resource figures. Four pinned official rules (semgrep-rules commit 17e31e11), Md5Crypt.java SHA-256 fa779456..., Semgrep 1.186.0, ten repeated runs. 0 findings in all ten (stdout empty).
+Method: python3 subprocess with time.perf_counter() for wall time and resource.getrusage(RUSAGE_CHILDREN).ru_maxrss for the largest resident set of any child process. The script is reproduced below; it is a measurement wrapper and not detection code.
+Limits: one machine (2 CPUs, 8 GB), warm file cache, rules read from a local clone, network not used (--metrics=off, --disable-version-check). ru_maxrss is cumulative across children, so the memory figure is a maximum, not a per-run value.
+
+----- script (measure.py) -----
+import subprocess,resource,time,sys,statistics as s,platform,os
+R='/root/cb-work/semgrep-rules/java/lang/security/audit'
+cfg=[R+'/crypto/use-of-md5-digest-utils.yaml',R+'/crypto/use-of-md5.yaml',R+'/crypto/weak-random.yaml',R+'/md5-used-as-password.yaml']
+cmd=['semgrep','scan','--metrics=off','--disable-version-check','--quiet']
+for c in cfg: cmd+=['--config',c]
+cmd.append('Md5Crypt.java')
+print('machine: Claude cloud container, %s, nproc %d'%(platform.platform(),os.cpu_count()))
+print('command:',' '.join(cmd))
+rows=[]
+for i in range(10):
+    before=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
+    t=time.perf_counter();p=subprocess.run(cmd,capture_output=True,text=True);d=time.perf_counter()-t
+    rss=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
+    rows.append((d,rss,p.returncode,len(p.stdout.strip())))
+    print('run %d: wall %.2f s, cumulative max RSS %d MB, exit %d, stdout bytes %d'%(i+1,d,rss/1024,p.returncode,len(p.stdout.strip())))
+t=[r[0] for r in rows]
+print('wall seconds: min %.2f median %.2f max %.2f mean %.2f sd %.2f (n=%d)'%(min(t),s.median(t),max(t),s.mean(t),s.stdev(t),len(t)))
+print('max resident set size over all runs: %d MB'%(max(r[1] for r in rows)/1024))
+
+----- output -----
+machine: Claude cloud container, Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39, nproc 2
+command: semgrep scan --metrics=off --disable-version-check --quiet --config /root/cb-work/semgrep-rules/java/lang/security/audit/crypto/use-of-md5-digest-utils.yaml --config /root/cb-work/semgrep-rules/java/lang/security/audit/crypto/use-of-md5.yaml --config /root/cb-work/semgrep-rules/java/lang/security/audit/crypto/weak-random.yaml --config /root/cb-work/semgrep-rules/java/lang/security/audit/md5-used-as-password.yaml Md5Crypt.java
+run 1: wall 1.90 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 2: wall 1.70 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 3: wall 1.75 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 4: wall 1.73 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 5: wall 1.72 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 6: wall 1.74 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 7: wall 1.69 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 8: wall 1.74 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 9: wall 1.70 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+run 10: wall 1.73 s, cumulative max RSS 113 MB, exit 0, stdout bytes 0
+wall seconds: min 1.69 median 1.73 max 1.90 mean 1.74 sd 0.06 (n=10)
+max resident set size over all runs: 113 MB
