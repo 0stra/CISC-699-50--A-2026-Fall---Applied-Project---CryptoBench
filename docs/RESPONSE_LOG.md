@@ -166,3 +166,9 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Status.** Student-reported and not independently verified. The log's last paragraph mentions estimated numbers; I did not say which numbers were estimates.
 - **Contradictions reconciled.** The 28 November answer ("not rehearsed") and the chat figures of 18 and 25 minutes are superseded by this log and not used.
 - **Unresolved.** One more timed run of the whole talk with the shortened slide 6, for the final presentation; the actual presentation test and offline fallback test.
+
+## Update, 5 December 2026 (H8, reference inventory)
+
+- **Done by me.** I reviewed the ten items against `Md5Crypt.java` and decided keep or change for each; the changes are applied as candidate v2 (valid CycloneDX 1.6, hashed). The salt-generation wrapper call sites are in. Record: `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`; `data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json`.
+- **Checked by Claude.** All my line claims match the pinned file.
+- **Unresolved.** Line 258, the prefix and hand-over questions, my disagreements with Gaurav's list and the freeze decision. Not frozen; no recall or precision.

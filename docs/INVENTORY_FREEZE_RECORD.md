@@ -51,3 +51,7 @@ Only the three creation lines 259, 275 and 312 are the target of the Semgrep MD5
 ## Update, 19 November 2026 evening
 
 An independent source-pass list (Gaurav Sharma) was received and compared by operation in draft (`data/reference_inventory/independent_pass_comparison_2026-11-19.md`). I have not reviewed the comparison. The candidate is unchanged and its hash is unchanged. It is still not frozen: I must review the comparison, decide whether wrapper-level salt and prefix operations belong in the inventory, validate again if the file changes, and write the final hash here.
+
+## Update, 5 December 2026
+
+I reviewed the ten items against the source (`docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`). Candidate v2 applies my changes to items 01, 04, 05, 07 and 08 (57 supporting lines), is valid CycloneDX 1.6 and is hashed (`f323ca1a5831db9deb04ddb3dec7289563f14e75c2c2e77d0dd5a066b6a48a43`). **Freeze decision: not frozen.** Open: line 258, the prefix and hand-over questions, my response to Gaurav's list, and whether to freeze. v1 (hash `fa216520…`) is kept unchanged.

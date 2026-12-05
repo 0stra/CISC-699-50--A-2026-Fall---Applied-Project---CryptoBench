@@ -1,0 +1,11 @@
+CycloneDX 1.6 schema validation of reference inventory candidate v2, run by Claude in its cloud container, 5 December 2026. Not the student's run.
+FILE: data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json
+SHA-256: f323ca1a5831db9deb04ddb3dec7289563f14e75c2c2e77d0dd5a066b6a48a43
+TOOL: check-jsonschema, version 0.39.0; schema bom-1.6.schema.json (same local copy as the 19 November validation)
+
+COMMAND 1:
+ok -- validation done
+
+COMMAND 2 (negative control, assetType changed to not-a-type):
+Schema validation errors were encountered.
+  /tmp/bad2.json::$.components[0].cryptoProperties.assetType: 'not-a-type' is not one of ['algorithm', 'certificate', 'protocol', 'related-crypto-material']
