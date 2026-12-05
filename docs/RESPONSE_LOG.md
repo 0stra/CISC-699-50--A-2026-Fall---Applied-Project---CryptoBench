@@ -158,4 +158,4 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 
 - **Done by me.** I re-ran the twelve variants and printed the rule. 12 of 12 outcomes equal the expected ones. An earlier attempt the same day recorded nothing, because Semgrep was not installed on my Mac; it is not counted.
 - **Evidence.** `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt` and `_compare.txt`. The raw file is transcribed from pasted terminal text; the original is on my computer.
-- **Unresolved.** My own sentence on what the rule requires; the third K4 conclusion (inventory not frozen).
+- **Unresolved.** The third K4 conclusion (inventory not frozen). My explanation of the rule: `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`.

@@ -91,7 +91,7 @@ Format of each line: path, SHA-256, role.
   Claims register v3: statuses added, L2 corrected
 
 - `analysis/results/claims_register_2026-11-19.md`  
-  sha256 `513c8c46d988aae51ceccd7d79b0d13ec86fe70e3d534ae5165d81bd86a5d0a5`  
+  sha256 `999ded9ba4150edd7424f0aa97f11a52182bd7a52d4fc5ef8ae69a079564f96b`  
   Claims register version 4 (K4 and K9 revised; K4 still provisional)
 
 - `analysis/results/figure_10_k4_variants_2026-11-19.png`  
@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `45e5eec9e9b032017b5ca6ad2af276340b7dae0833cab84454ceb6f9aa033d83`  
+  sha256 `71f5aee88bebcd24ab6a1346e7d0f4f902fc62daca40df0516fb7ecab8219cc1`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -501,3 +501,7 @@ Format of each line: path, SHA-256, role.
 - `journal/2026-12-05.md`  
   sha256 `6e75fdfbe58f8de14048b7a6a257e2c0e2600965b0a6c4d72e128678d0a83181`  
   Journal entry, 5 December
+
+- `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`  
+  sha256 `e54f1137951f5c9249297792e274e3ee3789554f3233574a41c2defcb1b2eb5a`  
+  My explanation of the K4 rule, with the original wording, Claude's accuracy note and the adopted wording
