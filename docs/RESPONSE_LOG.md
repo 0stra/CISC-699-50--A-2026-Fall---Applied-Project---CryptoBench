@@ -181,3 +181,9 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Checked by Claude.** Authors, titles, venues and years of the Ami papers are confirmed. The DOI I supplied for the 2022 paper is wrong (it is the Xplore document number); the correct DOI is 10.1109/SP46214.2022.00024. The 2022 page numbers conflict between sources. The 2026 volume, article number and DOI are mine and not confirmed.
 - **Status.** All † marks stay; the matrix is not changed to verified-by-me. Record: `docs/PAPER_REVIEW_2026-12-05.md`.
 - **Unresolved.** One sentence in my own words for each key paper and a check of the four numbers the thesis uses; the 2022 page range; the 2026 DOI.
+
+## Update, 5 December 2026 (H10, delivery and offline fallback)
+
+- **Reported by me.** The machine (MacBook Pro 2019, macOS 15.7.9) and that PowerPoint was used. The live deck link was not tested.
+- **Not reported.** A result for each of the six offline-test steps. They are not marked as passed.
+- **Unresolved.** The six step results; the live link; re-export of the backup deck PDF from the final deck. Record: `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`.

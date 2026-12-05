@@ -80,3 +80,7 @@ Restored from the Sprint I template on 29 October 2026 so the design constraint 
 6. Record every installed version in this file before running any method on real test material.
 
 No step needs custom code: every tool is installed and configured, not written.
+
+## Update, 5 December 2026: presentation and delivery machine
+
+MacBook Pro 13-inch 2019, 1.4 GHz quad-core Intel Core i5, 8 GB memory, macOS Sequoia 15.7.9 (from a screenshot sent by the student). Used for the 5 December K4 re-run (via Docker, Semgrep 1.186.0 image) and, with PowerPoint, for the delivery test described in `docs/DELIVERY_ACCESS_TEST_2026-12-05.md` (steps not yet reported).

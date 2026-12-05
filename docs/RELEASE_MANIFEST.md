@@ -307,7 +307,7 @@ Format of each line: path, SHA-256, role.
   Cross-check of numbers, claims and figures across thesis, deck and evidence (Claude, not yet repeated by me)
 
 - `docs/ENVIRONMENT.md`  
-  sha256 `3123eeb41c04c4605f5ced2321441f77a79ebf8f18ea02b96786b48c5a018a5f`  
+  sha256 `dcee5c2f84cbeb393d85554dbb0019bcf20740f11c7278fcd07293d681a774c1`  
   Pinned versions, hashes, check results
 
 - `docs/INDEPENDENT_REVIEW_RECORD_2026-11-19.md`  
@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `ab5cefb98ffe57184ab229003a6756138dd3a0bd1ab3a780c5c7f556a1ee1d64`  
+  sha256 `ad2400988394e515445c638ee6fdfd8feb313495cb6dae2044bdb0f615d59b06`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -525,3 +525,7 @@ Format of each line: path, SHA-256, role.
 - `docs/PAPER_REVIEW_2026-12-05.md`  
   sha256 `db9cbe650b695a3aa23cee1d12925dc75d35ce7b53dabced0c31f3984819a9fe`  
   Paper details supplied by me, Claude's bibliographic checks (Ami et al. DOI corrected) and reading status
+
+- `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`  
+  sha256 `0c820c5b7eff1d1f19e69b2cf3278474ba26984e34ae4ce4e145e31beb55ded1`  
+  Delivery and offline fallback test record: machine and software reported, steps not yet reported, live link not tested
