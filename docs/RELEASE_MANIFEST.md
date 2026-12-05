@@ -279,7 +279,7 @@ Format of each line: path, SHA-256, role.
   Synthetic 14-line control (written by Claude); not a sample
 
 - `docs/A13_REHEARSAL_AND_PACKAGE_CHECKLIST.md`  
-  sha256 `c33ab64ac5fb8319991a244bd5137455d0c7ca5ff51b82b3b0035742850e8f34`  
+  sha256 `870714714aad5902fcb39252a51e2c6c3fd3f2f1bfa9e6b961a1503760dc8d2a`  
   Assignment 13 rehearsal and package checklist (fill-in timing fields empty until I rehearse)
 
 - `docs/AI_VALIDATION_LEDGER.md`  
@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `71f5aee88bebcd24ab6a1346e7d0f4f902fc62daca40df0516fb7ecab8219cc1`  
+  sha256 `f234a0ee7c6219f33510b3354335ef31a0ab62f4fbac27a50821cc5cabb43833`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -371,7 +371,7 @@ Format of each line: path, SHA-256, role.
   Speaking outline for the deck
 
 - `docs/SPEAKING_SCRIPT_A13.md`  
-  sha256 `d6cef33529fad41948dc761bf6e28f1ba8d1f3b0da2804b009123d75450fec3d`  
+  sha256 `58247c20f7f6a7becfeb8e462289635942984b352395f727e74b30445ef9c501`  
   Updated speaking script (28 November; not timed aloud)
 
 - `docs/STUDENT_DECISION_PACK_A13.md`  
@@ -505,3 +505,7 @@ Format of each line: path, SHA-256, role.
 - `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`  
   sha256 `e54f1137951f5c9249297792e274e3ee3789554f3233574a41c2defcb1b2eb5a`  
   My explanation of the K4 rule, with the original wording, Claude's accuracy note and the adopted wording
+
+- `docs/REHEARSAL_LOG_2026-12-05.md`  
+  sha256 `cd718700df5d2c2173f847437af02c5bfd7e59185866dff609b05d20be8f8252`  
+  Student-submitted timed rehearsal log with Claude's check (reported, not independently verified)

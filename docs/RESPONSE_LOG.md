@@ -159,3 +159,10 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Done by me.** I re-ran the twelve variants and printed the rule. 12 of 12 outcomes equal the expected ones. An earlier attempt the same day recorded nothing, because Semgrep was not installed on my Mac; it is not counted.
 - **Evidence.** `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt` and `_compare.txt`. The raw file is transcribed from pasted terminal text; the original is on my computer.
 - **Unresolved.** The third K4 conclusion (inventory not frozen). My explanation of the rule: `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`.
+
+## Update, 5 December 2026 (H10, rehearsal)
+
+- **Reported by me.** A timed full run of 10:07 against a 9:30 target (37 s over), with slide times; slide 6 ran 20 s over; I shortened its spoken text and re-ran only that slide, reported at 0:57. Record: `docs/REHEARSAL_LOG_2026-12-05.md`.
+- **Status.** Student-reported and not independently verified. The log's last paragraph mentions estimated numbers; I did not say which numbers were estimates.
+- **Contradictions reconciled.** The 28 November answer ("not rehearsed") and the chat figures of 18 and 25 minutes are superseded by this log and not used.
+- **Unresolved.** One more timed run of the whole talk with the shortened slide 6, for the final presentation; the actual presentation test and offline fallback test.

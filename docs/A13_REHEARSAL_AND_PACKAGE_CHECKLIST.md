@@ -61,3 +61,7 @@ Dr. Shaalan’s final feedback is recorded as H6 to H10 in `docs/RESPONSE_LOG.md
 - **Claude did:** audited the manifest, README and links; corrected the README and manifest text; fixed the deck style rule and rendered the backup PDF; wrote this record, the question notes, the manifest audit, the K4 re-run steps, the closeout reflection draft and the response log entries.
 - **I decided:** the 9-minute planning target, that the K4 re-run and the rehearsal are mine to do, and what to leave pending.
 - **Verification so far:** Claude’s hash and link checks are mechanical. I have not read the new documents. The rehearsal fields are empty, on purpose.
+
+## Update, 5 December 2026
+
+The rehearsal fields in section 2 stay empty in this file, which records the state on 28 November. The rehearsal I report since then is in `docs/REHEARSAL_LOG_2026-12-05.md` (student-reported, not independently verified). It supersedes the 28 November statement that no rehearsal had been done.

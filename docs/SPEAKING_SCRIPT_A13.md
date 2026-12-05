@@ -1,6 +1,6 @@
 # Speaking script for the final presentation: CryptoBench feasibility study (about 8 to 9 minutes)
 
-Updated 28 November 2026 for Assignment 13. Read it slowly and pause at each slide change. Word count suggests about 8 minutes; I have not timed it aloud. Times are cumulative. Pronounce "CycloneDX" as "cyclone-D-X". If you run long, skip the sentences in brackets.
+Updated 28 November 2026 for Assignment 13. Read it slowly and pause at each slide change. Word count suggests about 8 minutes; The student reports a timed run on 5 December (10:07; see docs/REHEARSAL_LOG_2026-12-05.md); slide 6 was shortened after it. Times are cumulative. Pronounce "CycloneDX" as "cyclone-D-X". If you run long, skip the sentences in brackets.
 
 ## Slide 1. Cover (0:00 to 0:30)
 
@@ -28,7 +28,7 @@ The design had three tools and a hand-built inventory. What I executed is narrow
 
 ## Slide 6. Evidence: the procedure repeats (3:45 to 4:45)
 
-Here are the counts. The positive control gives one finding. The target file gives zero from all four rules. The negative control gives zero. The same-shape control gives one. This held on four Semgrep versions. I ran it, my AI assistant ran it, and on 19 November another person, Gaurav Sharma, ran it with a helper script. All 33 comparisons matched. I want to be careful about that third run: it is one person on one occasion, he used a script and not the document by hand, and what he told me about not using AI or help is relayed by me and not verified.
+These four counts are the controls. The positive and same-shape controls each give one finding; the real file and the negative control give zero, as expected. The result repeats on four Semgrep versions, on a laptop, a cloud container and my own Docker container. My 14 November re-run is repeatability, not independence. On 19 November Gaurav Sharma ran it once with a helper script, and 33 of 33 matched, though his statements are relayed by me and unverified. These are pilot counts, not recall or precision.
 
 ## Slide 7. Evidence: what the zero means (4:45 to 6:15)
 
