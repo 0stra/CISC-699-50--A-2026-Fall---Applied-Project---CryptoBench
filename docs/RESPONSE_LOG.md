@@ -189,3 +189,14 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Unresolved.** The six step results; the live link; re-export of the backup deck PDF from the final deck. Record: `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`.
 
 - **H10 update, 16:35 on 5 December.** Steps 1 to 3 of the offline test reported as working (deck PDF, PowerPoint Present mode, thesis PDF, Wi-Fi off). Steps 4 to 6 (evidence link offline and online, repository copy) not done. The test must be repeated on the final files.
+
+## Final-stage disposition (5 December 2026)
+
+Final thesis built on 5 December 2026 and stored under `submission/final/`. How each open item stands at submission. Nothing here says the supervisor approved anything.
+
+- **H6, title and research questions.** Applied in the final thesis: the title suggested by Dr. Shaalan, a feasibility framing, and RQ1 to RQ3 with the comparison kept as a design target. Applied by me; not confirmed by him.
+- **H7, rehearsal contradictions.** Reconciled in `docs/REHEARSAL_LOG_2026-12-05.md` (student-reported). Thesis Appendix C states this.
+- **H8, presentation and offline fallback.** Steps 1 to 3 reported working; steps 4 to 6, an online link test and a test on the final files are not done. Stays provisional.
+- **H9, own review of AI-prepared claims.** K4 conclusions 1 and 2 reproduced and explained by me (P9, EV-53 to EV-55); conclusion 3 not established. Inventory decisions saved (EV-56, EV-57). Papers: bibliographic checks only; marks kept.
+- **H10, one frozen package.** Record commit `4617a75`, tag `final-v1`. The inventory is not frozen and is stated as such.
+- **Not done and not claimed:** my own reading of the papers in the record; supervisor confirmation of unit and inventory; a re-recorded video against the final deck.
