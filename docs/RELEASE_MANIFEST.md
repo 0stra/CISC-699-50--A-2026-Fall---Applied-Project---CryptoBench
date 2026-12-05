@@ -30,6 +30,18 @@ Format of each line: path, SHA-256, role.
   sha256 `c3424af015b9d783a28a01af4cb7691ff0bb6827e08a3d33d017218ba9f47088`  
   Raw record: CycloneDX 1.6 schema validation of the candidate inventory, with negative control (check-jsonschema 0.39.0)
 
+- `analysis/raw/cyclonedx_schema_validation_REFERENCE_v2_2026-12-05.txt`  
+  sha256 `446c6ed4d3a9275c86742b8553226100c89307fb4cd4173ffe36073596ac6a72`  
+  Raw record: CycloneDX 1.6 validation of candidate v2, with negative control (run by Claude)
+
+- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt`  
+  sha256 `e97241ce7e3a2a67dbe15eb680cbc36d1fae00ef3727bf373f3ef02170253f0d`  
+  Raw record P9: my own re-run of the twelve K4 variants (Docker, Semgrep 1.186.0), transcribed from pasted output
+
+- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05_compare.txt`  
+  sha256 `31a04f2bb9d1d9dd2de2e79136d407f2c3cd4eb9d6ae02018a66b2c8036c52d9`  
+  Comparison of P9 with the expected outcomes (12 of 12 same)
+
 - `analysis/raw/semgrep_K4_variants_REFERENCE_2026-11-19.txt`  
   sha256 `16da81a31a92a6f8b294abe2ce7d1f30dbf4a38a9b1060534a27c94a92a4b5f2`  
   Raw run record: twelve K4 variants on the pinned rule, run by Claude (R4, Semgrep 1.186.0); expected outcomes committed before the run
@@ -74,6 +86,10 @@ Format of each line: path, SHA-256, role.
   sha256 `b946647bdb457b48e4902fe11e708e7c77bbe0983587a29f13f800c46990f353`  
   Raw run record: my own run on my MacBook
 
+- `analysis/raw/semgrep_resource_measurement_REFERENCE_2026-12-05.txt`  
+  sha256 `9297d98bbddd58bd7546ce24513cc15f2a1388c2e6413c0ffbe62bcf208c4d67`  
+  Ten timed runs of the four-rule scan (median 1.73 s, 113 MB) on Claude's container
+
 - `analysis/raw/semgrep_samshape_control_REFERENCE_2026-11-04.txt`  
   sha256 `adae4e3eee608e03f3312f7729c174044f59affe875235b53122fcf7cb6acfc7`  
   Raw run record: control run by Claude in container (R3)
@@ -97,6 +113,14 @@ Format of each line: path, SHA-256, role.
 - `analysis/results/figure_10_k4_variants_2026-11-19.png`  
   sha256 `4a1c404cd256d4d83e87119707b47043527ce9566126b01eaee00618ef59abf8`  
   Figure 4 of the Assignment 12 thesis (twelve K4 variants); drawn by Claude
+
+- `analysis/results/figure_11_architecture_2026-12-05.png`  
+  sha256 `76f0195f33959683d937fafae60b79503d9456944ee69acedb9638cd5d3ee148`  
+  Figure 1 of the final thesis (architecture)
+
+- `analysis/results/figure_12_pass_agreement_and_items_2026-12-05.png`  
+  sha256 `76e938590d1b421a345c5ca54959d35964be960fb02439cccc3bdc5fafd88e03`  
+  Figure 7 of the final thesis (pass agreement, lines per item)
 
 - `analysis/results/figure_1_proof_map.png`  
   sha256 `115e131ebda343cfdbedb18dbb3ab58ac3327941b00f6fc147eb5ae091530488`  
@@ -142,9 +166,17 @@ Format of each line: path, SHA-256, role.
   sha256 `d4aed27fab89b2397806cca9c8dd45be791eedb77ccbeef96b76d1aa5c902a64`  
   Script that draws figures 1, 2, 4 and 5 of the Assignment 12 thesis; written by Claude
 
+- `analysis/results/figures_final_source.py`  
+  sha256 `d94cd227e9b8f006eee8f06bba84d3cb60fc06a09d11e94b59d98412400b4262`  
+  Source of the two final-thesis figures (drawn by Claude)
+
 - `analysis/results/figures_thesis_source.py`  
   sha256 `3d602e75d2ac85906b7e7b174ded3c6f2f701cf91b1d405e2df5bb6a39e683de`  
   Script that draws figures 4 to 6 (facts from the claims register and logs)
+
+- `analysis/results/pass_agreement_stats_2026-12-05.md`  
+  sha256 `b40ff726ad9e96a4b10b6eb1fd6dddbe0763141437c3596f8b85d670a8e6bc8f`  
+  Cohen's kappa and Jaccard for my two manual passes (computed by Claude)
 
 - `analysis/scored/README.md`  
   sha256 `975fa9cc5d17847138b6595daaef1f6a6bc2889623f12fb804acdf6da2f74d8a`  
@@ -209,6 +241,10 @@ Format of each line: path, SHA-256, role.
 - `data/reference_inventory/reference_inventory_v1_candidate_2026-11-19.json`  
   sha256 `fa216520553f393ec294727c11e1e33a03e03a792a463f96be943b05a096f9cc`  
   Candidate reference inventory v1 (CycloneDX 1.6, 10 items, 53 lines); hashed, not frozen, not independent
+
+- `data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json`  
+  sha256 `21b13144a944001a1b1d534a5bb4722b0731c11c327750ffd1a7c870c86fa3a3`  
+  Reference inventory candidate v2 (58 lines in 10 items), CycloneDX 1.6; not frozen
 
 - `data/test_material/README.md`  
   sha256 `8bd8fd9345dabd4fad18199154a30986e3524e541667108b4a71d256423ea254`  
@@ -306,6 +342,10 @@ Format of each line: path, SHA-256, role.
   sha256 `0a3c59a2dbf6b63c812d2fd7c6d37c98893328d8ee405e0d4c67b1379f0dd0f5`  
   Cross-check of numbers, claims and figures across thesis, deck and evidence (Claude, not yet repeated by me)
 
+- `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`  
+  sha256 `e59551904bdabb5aaedc69eeb2861092e9af3317537d47bc4d470652c6122c5e`  
+  Delivery and offline fallback test record: steps 1 to 3 reported working, 4 to 6 not done, live link not tested
+
 - `docs/ENVIRONMENT.md`  
   sha256 `dcee5c2f84cbeb393d85554dbb0019bcf20740f11c7278fcd07293d681a774c1`  
   Pinned versions, hashes, check results
@@ -322,6 +362,10 @@ Format of each line: path, SHA-256, role.
   sha256 `e5ceeb2aab4e864d94722cfbd2cec745c8994866c5c55617f60e0eef786767f5`  
   Request and record template for an independent source pass (one list received 19 November)
 
+- `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`  
+  sha256 `4504b1a8d2baae75567a6a3098c8aa28f73922f366a0cbc95c4ec13a97f49a83`  
+  My item-by-item inventory decisions, Claude check and what was applied (v2 candidate, not frozen)
+
 - `docs/INVENTORY_FREEZE_RECORD.md`  
   sha256 `89aed0615433735e90b63c0b703176c62b0026412ef00ab2806119943ac79769`  
   Unit decision, candidate hash, why not frozen, what freezing requires
@@ -334,6 +378,10 @@ Format of each line: path, SHA-256, role.
   sha256 `6f2a452f50dd2e972154119617467513e9e9865a550f3b89d0e6a4c81668d75d`  
   Matching conditions of the rule behind K4, twelve variants, what is and is not supported, my checklist
 
+- `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`  
+  sha256 `e54f1137951f5c9249297792e274e3ee3789554f3233574a41c2defcb1b2eb5a`  
+  My explanation of the K4 rule, with the original wording, Claude's accuracy note and the adopted wording
+
 - `docs/K4_VARIANTS_RERUN_STEPS.md`  
   sha256 `a6860376bc6d5fae0ec41ca5de8bc88d7ea025b2c62d896e7fbb9633f1c6843f`  
   Steps for my own re-run of the twelve K4 variants (not yet done by me)
@@ -342,6 +390,10 @@ Format of each line: path, SHA-256, role.
   sha256 `6b157e4bdce5386d8ca426a32017fcece84aa603428f913230786277dd60cf54`  
   Assignment 13 audit of the final package components
 
+- `docs/PAPER_REVIEW_2026-12-05.md`  
+  sha256 `db9cbe650b695a3aa23cee1d12925dc75d35ce7b53dabced0c31f3984819a9fe`  
+  Paper details supplied by me, Claude's bibliographic checks (Ami et al. DOI corrected) and reading status
+
 - `docs/PROCEDURE_NOTES.md`  
   sha256 `f95afa397619b8bf35eee1dc7f3f9101e44c4ca66148a7f626e50ec9b917068c`  
   Status, run labels, protocol rules, fallback rules
@@ -349,6 +401,10 @@ Format of each line: path, SHA-256, role.
 - `docs/QUESTION_NOTES_A13.md`  
   sha256 `3938349ea72333958344a2ac2e096d5b85315492ee57a6295efa9d280775d429`  
   Practice answers with thesis and evidence pointers (Claude draft)
+
+- `docs/REHEARSAL_LOG_2026-12-05.md`  
+  sha256 `cd718700df5d2c2173f847437af02c5bfd7e59185866dff609b05d20be8f8252`  
+  Student-submitted timed rehearsal log with Claude's check (reported, not independently verified)
 
 - `docs/REPRODUCE.md`  
   sha256 `fa595a23b4903e47fdebaeabd131bc7c49c3b21b2853a83c70f917911fe90429`  
@@ -370,6 +426,10 @@ Format of each line: path, SHA-256, role.
   sha256 `144f7a37823e1c7b516a1905a792c9a683cf734569361f043fadeb9a466ea488`  
   Speaking outline for the deck
 
+- `docs/SPEAKING_SCRIPT_A12.md`  
+  sha256 `3a7392a3ea58aa214d5baa85569de8c462952d48ae2848417bd58216037b6197`  
+  Nine-minute speaking script for the deck (written by Claude; not yet rehearsed by me)
+
 - `docs/SPEAKING_SCRIPT_A13.md`  
   sha256 `58247c20f7f6a7becfeb8e462289635942984b352395f727e74b30445ef9c501`  
   Updated speaking script (28 November; not timed aloud)
@@ -377,10 +437,6 @@ Format of each line: path, SHA-256, role.
 - `docs/STUDENT_DECISION_PACK_A13.md`  
   sha256 `b90ffd1b5e55606e7047e5f19668bc930b3126864ba97b701e436472ca4c0b2d`  
   Reading and decision pack for me (K4, inventory scope, papers); preparation only, no results
-
-- `docs/SPEAKING_SCRIPT_A12.md`  
-  sha256 `3a7392a3ea58aa214d5baa85569de8c462952d48ae2848417bd58216037b6197`  
-  Nine-minute speaking script for the deck (written by Claude; not yet rehearsed by me)
 
 - `docs/TAG_AND_MANIFEST.md`  
   sha256 `38dcffd8cee491a708bb0a3fe87af05b999a93eab776cd74b4b337766f726e22`  
@@ -442,6 +498,10 @@ Format of each line: path, SHA-256, role.
   sha256 `4e8388d4677c87e6a015a7cb0376fd93dd78ea67c164cbd6d2635ccebb8fa579`  
   Journal entry, 28 November
 
+- `journal/2026-12-05.md`  
+  sha256 `6e75fdfbe58f8de14048b7a6a257e2c0e2600965b0a6c4d72e128678d0a83181`  
+  Journal entry, 5 December
+
 - `journal/README.md`  
   sha256 `1b819658a7d86afe71c422e8e9c7c10dc27ed6f101dd115b152a911cccbc0359`  
   Dated working entry
@@ -489,43 +549,3 @@ Format of each line: path, SHA-256, role.
 - `submission/A12/CryptoBench_12_Response_and_Remaining_Work_Note.pdf`  
   sha256 `e2932789f53de00e1ccbb4bbf07e339c852c6d17a3b124550d14cc230dd566d6`  
   Assignment 12 submission copy (thesis or note); not part of the record at the cited commit
-
-- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05.txt`  
-  sha256 `e97241ce7e3a2a67dbe15eb680cbc36d1fae00ef3727bf373f3ef02170253f0d`  
-  Raw record P9: my own re-run of the twelve K4 variants (Docker, Semgrep 1.186.0), transcribed from pasted output
-
-- `analysis/raw/semgrep_K4_variants_PERSONAL_2026-12-05_compare.txt`  
-  sha256 `31a04f2bb9d1d9dd2de2e79136d407f2c3cd4eb9d6ae02018a66b2c8036c52d9`  
-  Comparison of P9 with the expected outcomes (12 of 12 same)
-
-- `journal/2026-12-05.md`  
-  sha256 `6e75fdfbe58f8de14048b7a6a257e2c0e2600965b0a6c4d72e128678d0a83181`  
-  Journal entry, 5 December
-
-- `docs/K4_STUDENT_EXPLANATION_2026-12-05.md`  
-  sha256 `e54f1137951f5c9249297792e274e3ee3789554f3233574a41c2defcb1b2eb5a`  
-  My explanation of the K4 rule, with the original wording, Claude's accuracy note and the adopted wording
-
-- `docs/REHEARSAL_LOG_2026-12-05.md`  
-  sha256 `cd718700df5d2c2173f847437af02c5bfd7e59185866dff609b05d20be8f8252`  
-  Student-submitted timed rehearsal log with Claude's check (reported, not independently verified)
-
-- `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`  
-  sha256 `4504b1a8d2baae75567a6a3098c8aa28f73922f366a0cbc95c4ec13a97f49a83`  
-  My item-by-item inventory decisions, Claude check and what was applied (v2 candidate, not frozen)
-
-- `data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json`  
-  sha256 `21b13144a944001a1b1d534a5bb4722b0731c11c327750ffd1a7c870c86fa3a3`  
-  Reference inventory candidate v2 (58 lines in 10 items), CycloneDX 1.6; not frozen
-
-- `analysis/raw/cyclonedx_schema_validation_REFERENCE_v2_2026-12-05.txt`  
-  sha256 `446c6ed4d3a9275c86742b8553226100c89307fb4cd4173ffe36073596ac6a72`  
-  Raw record: CycloneDX 1.6 validation of candidate v2, with negative control (run by Claude)
-
-- `docs/PAPER_REVIEW_2026-12-05.md`  
-  sha256 `db9cbe650b695a3aa23cee1d12925dc75d35ce7b53dabced0c31f3984819a9fe`  
-  Paper details supplied by me, Claude's bibliographic checks (Ami et al. DOI corrected) and reading status
-
-- `docs/DELIVERY_ACCESS_TEST_2026-12-05.md`  
-  sha256 `e59551904bdabb5aaedc69eeb2861092e9af3317537d47bc4d470652c6122c5e`  
-  Delivery and offline fallback test record: steps 1 to 3 reported working, 4 to 6 not done, live link not tested
