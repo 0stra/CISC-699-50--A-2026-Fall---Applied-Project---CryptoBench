@@ -323,7 +323,7 @@ Format of each line: path, SHA-256, role.
   Request and record template for an independent source pass (one list received 19 November)
 
 - `docs/INVENTORY_FREEZE_RECORD.md`  
-  sha256 `d9385cd3240e8df6d52ce695c1107ffb9a9cac0a3c025494cc75c9ac71b3b34e`  
+  sha256 `89aed0615433735e90b63c0b703176c62b0026412ef00ab2806119943ac79769`  
   Unit decision, candidate hash, why not frozen, what freezing requires
 
 - `docs/ISSUE_LOG.md`  
@@ -355,7 +355,7 @@ Format of each line: path, SHA-256, role.
   Step-by-step reproduction of checks A, B, C, D
 
 - `docs/RESPONSE_LOG.md`  
-  sha256 `b81a877a2edc1528eeb7ecac5782cd3017374eca3d91d1ea0fd43d7ee0e3afa3`  
+  sha256 `4d442616f3d757aa7e881b7477a42b8930ba366fc080725a41b43a0bff2940f4`  
   Feedback item, change, location, unresolved issue
 
 - `docs/RESPONSE_NOTE_A12.md`  
@@ -511,13 +511,13 @@ Format of each line: path, SHA-256, role.
   Student-submitted timed rehearsal log with Claude's check (reported, not independently verified)
 
 - `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`  
-  sha256 `63912d9b1b2db7e65eb1c37a923ecd3f3e2234562673e98c1008d5d748dd8ed2`  
+  sha256 `4504b1a8d2baae75567a6a3098c8aa28f73922f366a0cbc95c4ec13a97f49a83`  
   My item-by-item inventory decisions, Claude check and what was applied (v2 candidate, not frozen)
 
 - `data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json`  
-  sha256 `f323ca1a5831db9deb04ddb3dec7289563f14e75c2c2e77d0dd5a066b6a48a43`  
-  Reference inventory candidate v2 (57 lines in 10 items), CycloneDX 1.6; not frozen
+  sha256 `21b13144a944001a1b1d534a5bb4722b0731c11c327750ffd1a7c870c86fa3a3`  
+  Reference inventory candidate v2 (58 lines in 10 items), CycloneDX 1.6; not frozen
 
 - `analysis/raw/cyclonedx_schema_validation_REFERENCE_v2_2026-12-05.txt`  
-  sha256 `82f8de90d8c4703329289aa95c66744f81fc2d7ca5668569f0523a476d72613c`  
+  sha256 `446c6ed4d3a9275c86742b8553226100c89307fb4cd4173ffe36073596ac6a72`  
   Raw record: CycloneDX 1.6 validation of candidate v2, with negative control (run by Claude)

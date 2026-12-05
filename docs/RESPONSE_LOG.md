@@ -172,3 +172,5 @@ Dr. Shaalan praised the package and gave five recommendations for the final thes
 - **Done by me.** I reviewed the ten items against `Md5Crypt.java` and decided keep or change for each; the changes are applied as candidate v2 (valid CycloneDX 1.6, hashed). The salt-generation wrapper call sites are in. Record: `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`; `data/reference_inventory/reference_inventory_v2_candidate_2026-12-05.json`.
 - **Checked by Claude.** All my line claims match the pinned file.
 - **Unresolved.** Line 258, the prefix and hand-over questions, my disagreements with Gaurav's list and the freeze decision. Not frozen; no recall or precision.
+
+- **H8 update, later on 5 December.** Line 258 moved to CB-INV-08 (renamed); v2 now 58 lines, hash `21b13144…`. Prefix operations and the hand-over are out of scope. Recorded as a scope difference from Gaurav's list. Freeze: stay provisional. See `docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`.

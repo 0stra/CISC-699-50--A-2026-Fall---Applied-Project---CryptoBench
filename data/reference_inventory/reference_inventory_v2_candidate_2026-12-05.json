@@ -591,8 +591,8 @@
     {
       "type": "cryptographic-asset",
       "bom-ref": "CB-INV-08",
-      "name": "Password converted to bytes",
-      "description": "The password is converted to UTF-8 bytes in the String overloads: line 133 in apr1Crypt(String) and line 150 in apr1Crypt(String, String).",
+      "name": "Password and salt converted to bytes",
+      "description": "The password is converted to UTF-8 bytes in the String overloads (line 133 in apr1Crypt(String) and line 150 in apr1Crypt(String, String)), and the extracted salt string is converted to UTF-8 bytes in the shared method (line 258).",
       "cryptoProperties": {
         "assetType": "related-crypto-material",
         "relatedCryptoMaterialProperties": {
@@ -610,6 +610,11 @@
             "location": "Md5Crypt.java",
             "line": 150,
             "additionalContext": "return apr1Crypt(keyBytes.getBytes(StandardCharsets.UTF_8), salt);"
+          },
+          {
+            "location": "Md5Crypt.java",
+            "line": 258,
+            "additionalContext": "final byte[] saltBytes = saltString.getBytes(StandardCharsets.UTF_8);"
           }
         ]
       },
@@ -624,7 +629,7 @@
         },
         {
           "name": "cryptobench:lines",
-          "value": "133, 150"
+          "value": "133, 150, 258"
         },
         {
           "name": "cryptobench:in-passes",

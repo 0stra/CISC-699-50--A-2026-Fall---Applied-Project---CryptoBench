@@ -55,3 +55,7 @@ An independent source-pass list (Gaurav Sharma) was received and compared by ope
 ## Update, 5 December 2026
 
 I reviewed the ten items against the source (`docs/INVENTORY_DECISIONS_STUDENT_2026-12-05.md`). Candidate v2 applies my changes to items 01, 04, 05, 07 and 08 (57 supporting lines), is valid CycloneDX 1.6 and is hashed (`f323ca1a5831db9deb04ddb3dec7289563f14e75c2c2e77d0dd5a066b6a48a43`). **Freeze decision: not frozen.** Open: line 258, the prefix and hand-over questions, my response to Gaurav's list, and whether to freeze. v1 (hash `fa216520…`) is kept unchanged.
+
+## Update, 5 December 2026 (later): decisions
+
+Line 258 moved to CB-INV-08 (renamed "Password and salt converted to bytes"). Candidate v2 now has 58 lines in 10 items, SHA-256 `21b13144a944001a1b1d534a5bb4722b0731c11c327750ffd1a7c870c86fa3a3`, valid CycloneDX 1.6. Wrapper prefix operations and the hand-over are out of scope by my decision; this is recorded as a scope difference from Gaurav's list. **Freeze decision: stay provisional.** The earlier hash `f323ca1a…` belonged to the first version of v2 and is superseded.
